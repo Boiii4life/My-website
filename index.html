@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Volitov D - World's first 100% privacy-first, ultra-premium social media management agency. Get results in 60 days or we work until you do.">
+  <title>Volitov D | Ultra-Premium Social Media Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+      <div class="sidebar-logo"><img src="assets/logo.jpg" alt="Volitov D" style="width: 55px; height: 55px; object-fit: contain;"></div>
+      <div class="sidebar-nav">
+        <a href="index.html" class="nav-item active">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Home</span>
+        </a>
+        <a href="packages.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Packages</span>
+        </a>
+        <a href="blog.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Blog</span>
+        </a>
+        <a href="store.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Store</span>
+        </a>
+        <a href="apps.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Apps</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top Header -->
+      <header class="top-header">
+        <a href="login.html" class="btn btn-glass btn-login">Login</a>
+        <a href="signup.html" class="btn btn-glass btn-signup">Sign Up</a>
+        <div class="user-menu" style="display: none;">
+          <span class="user-name"></span>
+          <a href="admin.html" class="btn btn-glass btn-sm admin-link" style="display: none;">Admin</a>
+          <button onclick="Auth.signOut()" class="btn btn-glass btn-sm">Logout</button>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Get a Free Audit</a>
+      </header>
+
+      <!-- Mobile Header -->
+      <header class="mobile-header">
+        <span class="mobile-logo">Volitov D</span>
+        <a href="contact.html" class="btn btn-primary mobile-cta">Free Audit</a>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-background">
+          <div class="hero-gradient"></div>
+          <div class="hero-grid"></div>
+          <div class="hero-orb hero-orb-1"></div>
+          <div class="hero-orb hero-orb-2"></div>
+        </div>
+        
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                Privacy-First Agency
+              </div>
+              <h1 class="hero-title">
+                The World's Most <span class="highlight">Premium</span> Social Media Agency
+              </h1>
+              <p class="hero-subtitle">
+                World's first 100% privacy-first, ultra-premium social media management agency. Being with us now is like being on the yacht with tomorrow's social tycoons.
+              </p>
+              <div class="hero-guarantee">
+                <span class="hero-guarantee-icon">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <polyline points="9 12 11 14 15 10"/>
+                  </svg>
+                </span>
+                <span class="hero-guarantee-text">
+                  If you don't see results in 60 days, we work until you do.
+                </span>
+              </div>
+              <div class="hero-cta">
+                <a href="contact.html" class="btn btn-accent btn-lg">Get a Free Audit</a>
+                <a href="packages.html" class="btn btn-outline btn-lg">View Packages</a>
+              </div>
+            </div>
+            
+            <div class="hero-visual">
+              <div class="hero-3d-container">
+                <div class="floating-card floating-card-1">
+                  <div class="card-inner">
+                    <div class="card-header">
+                      <div class="card-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                      </div>
+                      <span class="card-title">Engagement Rate</span>
+                    </div>
+                    <div class="card-stat">+847%</div>
+                    <div class="card-stat-label">Average Growth</div>
+                  </div>
+                </div>
+                <div class="floating-card floating-card-2">
+                  <div class="card-inner">
+                    <div class="card-header">
+                      <div class="card-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                          <circle cx="9" cy="7" r="4"/>
+                          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                      </div>
+                      <span class="card-title">Lead Pipeline</span>
+                    </div>
+                    <div class="card-graph">
+                      <div class="graph-bar" style="height: 40%"></div>
+                      <div class="graph-bar" style="height: 55%"></div>
+                      <div class="graph-bar" style="height: 45%"></div>
+                      <div class="graph-bar" style="height: 70%"></div>
+                      <div class="graph-bar" style="height: 85%"></div>
+                      <div class="graph-bar" style="height: 75%"></div>
+                      <div class="graph-bar" style="height: 95%"></div>
+                    </div>
+                    <div class="card-stat">2.4K</div>
+                    <div class="card-stat-label">Qualified Leads</div>
+                  </div>
+                </div>
+                <div class="floating-card floating-card-3">
+                  <div class="card-inner">
+                    <div class="card-header">
+                      <div class="card-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="12" cy="12" r="10"/>
+                          <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                      </div>
+                      <span class="card-title">Response Time</span>
+                    </div>
+                    <div class="card-stat">&lt;2h</div>
+                    <div class="card-stat-label">Average Reply</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story / Philosophy Section -->
+      <section class="section story-section">
+        <div class="container">
+          <div class="packages-header">
+            <h2>Why Volitov D?</h2>
+            <p class="lead">Built for decision-makers who demand excellence and privacy.</p>
+          </div>
+          <div class="story-grid">
+            <div class="story-card">
+              <div class="story-card-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </div>
+              <h3>Privacy-First Philosophy</h3>
+              <p>Your data stays yours. We employ zero-knowledge practices and never share your information with third parties. Complete confidentiality is non-negotiable.</p>
+            </div>
+            <div class="story-card delay-1">
+              <div class="story-card-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+              <h3>Ultra-Premium Service</h3>
+              <p>Limited capacity. Unlimited attention. We only work with select clients to ensure every account receives the meticulous care it deserves. Quality over quantity, always.</p>
+            </div>
+            <div class="story-card delay-2">
+              <div class="story-card-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <h3>First-Mover Advantage</h3>
+              <p>Working with Volitov D now is like catching an early Apple wave. You're not just getting a service — you're joining the future of social media excellence.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats / Results Section -->
+      <section class="section stats-section section-dark">
+        <div class="container">
+          <div class="stats-header">
+            <h2>What Results Really Mean</h2>
+            <p>Not vanity metrics. Real business outcomes that move the needle.</p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" data-target="847">847%</div>
+              <div class="stat-label">Average Engagement Increase</div>
+            </div>
+            <div class="stat-card delay-1">
+              <div class="stat-number" data-target="92">92%</div>
+              <div class="stat-label">Lead Quality Score</div>
+            </div>
+            <div class="stat-card delay-2">
+              <div class="stat-number" data-target="3">3.2x</div>
+              <div class="stat-label">Pipeline Growth</div>
+            </div>
+            <div class="stat-card delay-3">
+              <div class="stat-number" data-target="100">100%</div>
+              <div class="stat-label">Privacy Compliance</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Packages Preview -->
+      <section class="section packages-preview">
+        <div class="container">
+          <div class="packages-header">
+            <h2>Packages Built for Growth</h2>
+            <p class="lead">Choose the orbit that matches your ambition.</p>
+          </div>
+          <div class="packages-grid">
+            <div class="package-card">
+              <span class="package-name">IGNITE</span>
+              <h3 class="package-title">The Spark Stage</h3>
+              <div class="package-price">
+                <span class="amount">$750</span>
+                <span class="period">/month</span>
+              </div>
+              <p class="package-description">Perfect for emerging brands ready to establish their social presence with precision and privacy.</p>
+              <a href="packages.html" class="btn btn-outline package-cta">Learn More</a>
+            </div>
+            <div class="package-card featured">
+              <span class="package-badge">Most Popular</span>
+              <span class="package-name">ORBIT</span>
+              <h3 class="package-title">The Recognition Stage</h3>
+              <div class="package-price">
+                <span class="amount">$2,500</span>
+                <span class="period">/month</span>
+              </div>
+              <p class="package-description">For brands ready to dominate their niche with comprehensive social strategies and premium content.</p>
+              <a href="packages.html" class="btn btn-primary package-cta">Get Started</a>
+            </div>
+            <div class="package-card">
+              <span class="package-name">SINGULARITY</span>
+              <h3 class="package-title">The Infinite Stage</h3>
+              <div class="package-price">
+                <span class="amount">$15,000</span>
+                <span class="period">/month</span>
+              </div>
+              <p class="package-description">Enterprise-level social dominance with dedicated teams, unlimited content, and white-glove service.</p>
+              <a href="packages.html" class="btn btn-outline package-cta">Contact Us</a>
+            </div>
+          </div>
+          <div class="text-center mt-8">
+            <a href="packages.html" class="btn btn-glass">View All Packages</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Bar -->
+      <section class="section cta-bar">
+        <div class="container">
+          <div class="cta-bar-content">
+            <div class="cta-bar-text">
+              <h3>Get a Free Audit by Senior Strategists</h3>
+              <p>Discover untapped potential in your social presence. No strings attached.</p>
+            </div>
+            <a href="contact.html" class="btn btn-accent btn-lg">Get My Audit</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust / Social Proof -->
+      <section class="section trust-section">
+        <div class="container">
+          <div class="trust-header">
+            <p class="lead">Trusted by early-stage disruptors and elite brands alike.</p>
+          </div>
+          <div class="trust-logos">
+            <svg class="trust-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="40" fill="#e5e7eb" rx="4"/>
+              <text x="60" y="25" text-anchor="middle" fill="#9ca3af" font-size="12">Brand Logo</text>
+            </svg>
+            <svg class="trust-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="40" fill="#e5e7eb" rx="4"/>
+              <text x="60" y="25" text-anchor="middle" fill="#9ca3af" font-size="12">Brand Logo</text>
+            </svg>
+            <svg class="trust-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="40" fill="#e5e7eb" rx="4"/>
+              <text x="60" y="25" text-anchor="middle" fill="#9ca3af" font-size="12">Brand Logo</text>
+            </svg>
+            <svg class="trust-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="40" fill="#e5e7eb" rx="4"/>
+              <text x="60" y="25" text-anchor="middle" fill="#9ca3af" font-size="12">Brand Logo</text>
+            </svg>
+            <svg class="trust-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="40" fill="#e5e7eb" rx="4"/>
+              <text x="60" y="25" text-anchor="middle" fill="#9ca3af" font-size="12">Brand Logo</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="section faq-section">
+        <div class="container">
+          <div class="faq-header">
+            <h2>Frequently Asked Questions</h2>
+            <p class="lead">Everything you need to know about working with Volitov D.</p>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <div class="faq-question">
+                <h4>What makes Volitov D different from other agencies?</h4>
+                <span class="faq-icon">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>We're the world's first 100% privacy-first social media agency. Unlike others, we never share your data, employ zero-knowledge practices, and maintain strict confidentiality. Plus, our limited capacity means you get premium attention that mass agencies can't offer.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question">
+                <h4>What does the 60-day guarantee mean?</h4>
+                <span class="faq-icon">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>If you don't see measurable results within 60 days of working with us, we continue working for free until you do. Results are defined by engagement growth, lead quality, and pipeline metrics — not vanity numbers.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question">
+                <h4>How do you protect my brand's privacy?</h4>
+                <span class="faq-icon">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>We use encrypted communication channels, secure credential storage, and strict NDA agreements. Your strategy, data, and business information never leave our secure systems and are never shared with third parties.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question">
+                <h4>What industries do you work with?</h4>
+                <span class="faq-icon">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>We work with decision-makers across all industries in the USA. From tech startups to established enterprises, our strategies adapt to your specific market and audience needs.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-question">
+                <h4>How quickly can I get started?</h4>
+                <span class="faq-icon">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>After your free audit, we can typically onboard new clients within 48-72 hours. Due to our limited capacity, availability may vary — we recommend booking your audit as soon as possible.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-8">
+            <a href="packages.html" class="btn btn-glass">View All Packages</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <h3>Volitov D</h3>
+              <p>World's first 100% privacy-first, ultra-premium social media management agency. Your success is our only metric.</p>
+            </div>
+            <div class="footer-column">
+              <h4>Company</h4>
+              <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Resources</h4>
+              <ul class="footer-links">
+                <li><a href="store.html">Store</a></li>
+                <li><a href="apps.html">Apps</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Contact</h4>
+              <ul class="footer-links">
+                <li><a href="mailto:hello@volitovd.com">hello@volitovd.com</a></li>
+                <li><a href="contact.html">Get a Free Audit</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2024 Volitov D. All rights reserved.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Mobile Navigation -->
+      <nav class="mobile-nav">
+        <div class="mobile-nav-items">
+          <a href="index.html" class="mobile-nav-item active">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+            <span>Home</span>
+          </a>
+          <a href="packages.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+            <span>Packages</span>
+          </a>
+          <a href="blog.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            <span>Blog</span>
+          </a>
+          <a href="store.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span>Store</span>
+          </a>
+          <a href="apps.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+            <span>Apps</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

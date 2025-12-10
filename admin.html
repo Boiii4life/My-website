@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Volitov D Super Admin Dashboard - Complete content management system">
+  <title>Super Admin Dashboard | Volitov D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="app-container">
+    <nav class="sidebar admin-sidebar">
+      <div class="sidebar-logo">
+        <img src="assets/logo.jpg" alt="Volitov D" style="width: 55px; height: 55px; object-fit: contain;">
+      </div>
+      <div class="sidebar-nav admin-nav">
+        <a href="#" class="nav-item admin-nav-item active" data-tab="dashboard" title="Dashboard">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="7" height="9"/>
+              <rect x="14" y="3" width="7" height="5"/>
+              <rect x="14" y="12" width="7" height="9"/>
+              <rect x="3" y="16" width="7" height="5"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Dashboard</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="blogs" title="Blog Management">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              <path d="M2 2l7.586 7.586"/>
+              <circle cx="11" cy="11" r="2"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Blogs</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="products" title="Store & Products">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Products</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="packages" title="Packages">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Packages</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="apps" title="Mobile Apps">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+              <line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Apps</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="users" title="Users">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Users</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="audits" title="Audit Requests">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Audits</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="purchases" title="Purchases">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <line x1="12" y1="1" x2="12" y2="23"/>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Purchases</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="integrations" title="Integrations">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Integrations</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="discounts" title="Discounts">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+              <line x1="7" y1="7" x2="7.01" y2="7"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Discounts</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="themes" title="Themes">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Themes</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="analytics" title="Analytics">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Analytics</span>
+        </a>
+        <a href="#" class="nav-item admin-nav-item" data-tab="settings" title="Settings">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Settings</span>
+        </a>
+        <div class="nav-divider"></div>
+        <a href="index.html" class="nav-item admin-nav-item" title="View Site">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">View Site</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="main-content admin-main">
+      <header class="admin-top-header">
+        <div class="admin-header-left">
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="admin-header-right">
+          <span class="admin-user-badge" id="adminRoleBadge">Admin</span>
+          <span class="admin-user-name" id="adminUserName"></span>
+          <button onclick="Auth.signOut()" class="btn btn-glass btn-sm">Logout</button>
+        </div>
+      </header>
+
+      <div class="admin-container">
+        <!-- Dashboard Panel -->
+        <div id="dashboard-panel" class="admin-panel active">
+          <div class="dashboard-stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon users-icon">
+                <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <div class="stat-info">
+                <span class="stat-value" id="statTotalUsers">0</span>
+                <span class="stat-label">Total Users</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon revenue-icon">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <div class="stat-info">
+                <span class="stat-value" id="statTotalRevenue">$0</span>
+                <span class="stat-label">Total Revenue</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon purchases-icon">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              </div>
+              <div class="stat-info">
+                <span class="stat-value" id="statTotalPurchases">0</span>
+                <span class="stat-label">Total Purchases</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon audits-icon">
+                <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <div class="stat-info">
+                <span class="stat-value" id="statPendingAudits">0</span>
+                <span class="stat-label">Pending Audits</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-stats-grid secondary">
+            <div class="stat-card small">
+              <span class="stat-mini-value" id="statActivePackages">0</span>
+              <span class="stat-mini-label">Live Packages</span>
+            </div>
+            <div class="stat-card small">
+              <span class="stat-mini-value" id="statDraftPackages">0</span>
+              <span class="stat-mini-label">Draft Packages</span>
+            </div>
+            <div class="stat-card small">
+              <span class="stat-mini-value" id="statPublishedProducts">0</span>
+              <span class="stat-mini-label">Published Products</span>
+            </div>
+            <div class="stat-card small">
+              <span class="stat-mini-value" id="statDraftProducts">0</span>
+              <span class="stat-mini-label">Draft Products</span>
+            </div>
+            <div class="stat-card small">
+              <span class="stat-mini-value" id="statPublishedBlogs">0</span>
+              <span class="stat-mini-label">Published Blogs</span>
+            </div>
+            <div class="stat-card small">
+              <span class="stat-mini-value" id="statPublishedApps">0</span>
+              <span class="stat-mini-label">Published Apps</span>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="dashboard-section">
+              <div class="section-header">
+                <h3>Recent Purchases</h3>
+                <a href="#" onclick="AdminPanel.switchTab('purchases'); return false;">View All</a>
+              </div>
+              <table class="admin-table compact">
+                <thead>
+                  <tr>
+                    <th>User</th>
+                    <th>Item</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="dashboardRecentPurchases">
+                  <tr><td colspan="4">Loading...</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="dashboard-section">
+              <div class="section-header">
+                <h3>Recent Audit Requests</h3>
+                <a href="#" onclick="AdminPanel.switchTab('audits'); return false;">View All</a>
+              </div>
+              <table class="admin-table compact">
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Company</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                  </tr>
+                </thead>
+                <tbody id="dashboardRecentAudits">
+                  <tr><td colspan="4">Loading...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Management Panel -->
+        <div id="blogs-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Blog Management</h2>
+              <div class="filter-group">
+                <select id="blogStatusFilter" onchange="AdminPanel.loadBlogs()">
+                  <option value="">All Status</option>
+                  <option value="published">Published</option>
+                  <option value="draft">Draft</option>
+                  <option value="hidden">Hidden</option>
+                  <option value="archived">Archived</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" onclick="AdminPanel.showBlogModal()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              New Blog Post
+            </button>
+          </div>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Author</th>
+                <th>Status</th>
+                <th>Views</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="blogsTable">
+              <tr><td colspan="7">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Products Panel -->
+        <div id="products-panel" class="admin-panel">
+          <div class="panel-tabs">
+            <button class="panel-tab active" data-subtab="products-list">Products</button>
+            <button class="panel-tab" data-subtab="categories-list">Categories</button>
+          </div>
+          
+          <div id="products-list" class="panel-subtab active">
+            <div class="panel-header">
+              <div class="panel-header-left">
+                <h2>Store Products</h2>
+                <div class="filter-group">
+                  <select id="productStatusFilter" onchange="AdminPanel.loadProducts()">
+                    <option value="">All Status</option>
+                    <option value="published">Published</option>
+                    <option value="draft">Draft</option>
+                    <option value="hidden">Hidden</option>
+                    <option value="in_progress">In Progress</option>
+                  </select>
+                  <select id="productCategoryFilter" onchange="AdminPanel.loadProducts()">
+                    <option value="">All Categories</option>
+                  </select>
+                </div>
+              </div>
+              <button class="btn btn-primary" onclick="AdminPanel.showProductModal()">
+                <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                New Product
+              </button>
+            </div>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Status</th>
+                  <th>Downloads</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="productsTable">
+                <tr><td colspan="6">Loading...</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="categories-list" class="panel-subtab">
+            <div class="panel-header">
+              <h2>Product Categories</h2>
+              <button class="btn btn-primary" onclick="AdminPanel.showCategoryModal()">
+                <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                New Category
+              </button>
+            </div>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Slug</th>
+                  <th>Products</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="categoriesTable">
+                <tr><td colspan="5">Loading...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Packages Panel -->
+        <div id="packages-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Service Packages</h2>
+              <div class="filter-group">
+                <select id="packageStatusFilter" onchange="AdminPanel.loadPackages()">
+                  <option value="">All Status</option>
+                  <option value="live">Live</option>
+                  <option value="draft">Draft</option>
+                  <option value="in_progress">In Progress</option>
+                  <option value="archived">Archived</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" onclick="AdminPanel.showPackageModal()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              New Package
+            </button>
+          </div>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Tier</th>
+                <th>Price</th>
+                <th>Type</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="packagesTable">
+              <tr><td colspan="6">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Apps Panel -->
+        <div id="apps-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Mobile Apps</h2>
+              <div class="filter-group">
+                <select id="appStatusFilter" onchange="AdminPanel.loadApps()">
+                  <option value="">All Status</option>
+                  <option value="published">Published</option>
+                  <option value="draft">Draft</option>
+                  <option value="hidden">Hidden</option>
+                </select>
+                <select id="appPlatformFilter" onchange="AdminPanel.loadApps()">
+                  <option value="">All Platforms</option>
+                  <option value="ios">iOS</option>
+                  <option value="android">Android</option>
+                  <option value="windows">Windows</option>
+                  <option value="macos">macOS</option>
+                  <option value="web">Web</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" onclick="AdminPanel.showAppModal()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              New App
+            </button>
+          </div>
+          <div class="apps-grid" id="appsGrid">
+            <div class="loading-placeholder">Loading...</div>
+          </div>
+        </div>
+
+        <!-- Users Panel -->
+        <div id="users-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>User Management</h2>
+              <div class="filter-group">
+                <select id="userRoleFilter" onchange="AdminPanel.loadUsers()">
+                  <option value="">All Roles</option>
+                  <option value="client">Client</option>
+                  <option value="admin">Admin</option>
+                  <option value="super_admin">Super Admin</option>
+                </select>
+                <select id="userStatusFilter" onchange="AdminPanel.loadUsers()">
+                  <option value="">All Status</option>
+                  <option value="active">Active</option>
+                  <option value="inactive">Inactive</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Email</th>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Joined</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="usersTable">
+              <tr><td colspan="7">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Audits Panel -->
+        <div id="audits-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Audit Requests</h2>
+              <div class="filter-group">
+                <select id="auditStatusFilter" onchange="AdminPanel.loadAuditRequests()">
+                  <option value="">All Status</option>
+                  <option value="pending">Pending</option>
+                  <option value="in_progress">In Progress</option>
+                  <option value="completed">Completed</option>
+                  <option value="cancelled">Cancelled</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Company</th>
+                <th>Budget</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="auditRequestsTable">
+              <tr><td colspan="7">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Purchases Panel -->
+        <div id="purchases-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Purchase History</h2>
+              <div class="filter-group">
+                <select id="purchaseStatusFilter" onchange="AdminPanel.loadPurchases()">
+                  <option value="">All Status</option>
+                  <option value="pending">Pending</option>
+                  <option value="paid">Paid</option>
+                  <option value="failed">Failed</option>
+                  <option value="refunded">Refunded</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>User</th>
+                <th>Item</th>
+                <th>Amount</th>
+                <th>Gateway</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="purchasesTable">
+              <tr><td colspan="8">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Integrations Panel -->
+        <div id="integrations-panel" class="admin-panel">
+          <div class="panel-header">
+            <h2>Integrations Center</h2>
+            <button class="btn btn-primary" onclick="AdminPanel.showCustomIntegrationModal()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              Add Custom Integration
+            </button>
+          </div>
+
+          <div class="integrations-section">
+            <h3>Payment Gateways</h3>
+            <div class="integrations-grid">
+              <div class="integration-card" data-integration="stripe">
+                <div class="integration-icon stripe">
+                  <svg viewBox="0 0 24 24"><path d="M13.479 9.883c-1.626-.604-2.512-1.067-2.512-1.803 0-.622.511-1.035 1.423-1.035 1.523 0 3.082.623 4.132 1.152l.587-3.564c-.889-.467-2.566-1.152-4.71-1.152-1.542 0-2.822.414-3.72 1.152-1.007.826-1.534 2.023-1.534 3.454 0 2.605 1.626 3.727 4.178 4.672 1.645.604 2.205 1.089 2.205 1.826 0 .715-.587 1.152-1.67 1.152-1.187 0-3.073-.604-4.457-1.423l-.604 3.649c1.152.715 3.186 1.355 5.346 1.355 1.626 0 2.983-.391 3.942-1.130 1.097-.849 1.712-2.128 1.712-3.694-.009-2.675-1.67-3.795-4.318-4.611z"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">Stripe</span>
+                  <span class="integration-status" id="stripeStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('stripe', 'payment')">Configure</button>
+              </div>
+              <div class="integration-card" data-integration="paypal">
+                <div class="integration-icon paypal">
+                  <svg viewBox="0 0 24 24"><path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106z"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">PayPal</span>
+                  <span class="integration-status" id="paypalStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('paypal', 'payment')">Configure</button>
+              </div>
+              <div class="integration-card" data-integration="lemonsqueezy">
+                <div class="integration-icon lemon">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">Lemon Squeezy</span>
+                  <span class="integration-status" id="lemonsqueezyStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('lemonsqueezy', 'payment')">Configure</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="integrations-section">
+            <h3>Email & Marketing</h3>
+            <div class="integrations-grid">
+              <div class="integration-card" data-integration="mailchimp">
+                <div class="integration-icon email">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">Mailchimp</span>
+                  <span class="integration-status" id="mailchimpStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('mailchimp', 'email')">Configure</button>
+              </div>
+              <div class="integration-card" data-integration="sendgrid">
+                <div class="integration-icon email">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">SendGrid</span>
+                  <span class="integration-status" id="sendgridStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('sendgrid', 'email')">Configure</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="integrations-section">
+            <h3>Analytics & Tracking</h3>
+            <div class="integrations-grid">
+              <div class="integration-card" data-integration="google_analytics">
+                <div class="integration-icon analytics">
+                  <svg viewBox="0 0 24 24"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">Google Analytics</span>
+                  <span class="integration-status" id="google_analyticsStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('google_analytics', 'analytics')">Configure</button>
+              </div>
+              <div class="integration-card" data-integration="facebook_pixel">
+                <div class="integration-icon social">
+                  <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </div>
+                <div class="integration-info">
+                  <span class="integration-name">Facebook Pixel</span>
+                  <span class="integration-status" id="facebook_pixelStatus">Not Configured</span>
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="AdminPanel.showIntegrationModal('facebook_pixel', 'analytics')">Configure</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="integrations-section">
+            <h3>Custom API Integrations</h3>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Type</th>
+                  <th>API Key</th>
+                  <th>Status</th>
+                  <th>Last Synced</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="customIntegrationsTable">
+                <tr><td colspan="6">No custom integrations configured</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Discounts Panel -->
+        <div id="discounts-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Discount Codes & Coupons</h2>
+              <div class="filter-group">
+                <select id="discountStatusFilter" onchange="AdminPanel.loadDiscounts()">
+                  <option value="">All Status</option>
+                  <option value="active">Active</option>
+                  <option value="inactive">Inactive</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" onclick="AdminPanel.showDiscountModal()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              New Discount
+            </button>
+          </div>
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Name</th>
+                <th>Discount</th>
+                <th>Usage</th>
+                <th>Valid Period</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="discountsTable">
+              <tr><td colspan="7">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Themes Panel -->
+        <div id="themes-panel" class="admin-panel">
+          <div class="panel-header">
+            <div class="panel-header-left">
+              <h2>Themes & Seasonal Events</h2>
+              <div class="filter-group">
+                <select id="themeTypeFilter" onchange="AdminPanel.loadThemes()">
+                  <option value="">All Types</option>
+                  <option value="seasonal">Seasonal</option>
+                  <option value="promotional">Promotional</option>
+                  <option value="special">Special</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" onclick="AdminPanel.showThemeModal()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              New Theme
+            </button>
+          </div>
+          <div class="themes-grid" id="themesGrid">
+            <div class="loading-placeholder">Loading...</div>
+          </div>
+        </div>
+
+        <!-- Analytics Panel -->
+        <div id="analytics-panel" class="admin-panel">
+          <div class="panel-header">
+            <h2>Analytics Dashboard</h2>
+            <div class="filter-group">
+              <select id="analyticsPeriod" onchange="AdminPanel.loadAnalytics()">
+                <option value="7">Last 7 Days</option>
+                <option value="30" selected>Last 30 Days</option>
+                <option value="90">Last 90 Days</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="analytics-overview">
+            <div class="analytics-card highlight">
+              <div class="analytics-icon revenue">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <div class="analytics-data">
+                <span class="analytics-value" id="analyticsRevenue">$0</span>
+                <span class="analytics-label">Total Revenue</span>
+              </div>
+            </div>
+            <div class="analytics-card">
+              <div class="analytics-icon users">
+                <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <div class="analytics-data">
+                <span class="analytics-value" id="analyticsUsers">0</span>
+                <span class="analytics-label">Total Users</span>
+              </div>
+            </div>
+            <div class="analytics-card">
+              <div class="analytics-icon orders">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              </div>
+              <div class="analytics-data">
+                <span class="analytics-value" id="analyticsAOV">$0</span>
+                <span class="analytics-label">Avg. Order Value</span>
+              </div>
+            </div>
+            <div class="analytics-card">
+              <div class="analytics-icon growth">
+                <svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+              </div>
+              <div class="analytics-data">
+                <span class="analytics-value" id="analyticsNewUsers">0</span>
+                <span class="analytics-label">New Users (30d)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="analytics-charts">
+            <div class="chart-container">
+              <h3>Revenue Over Time</h3>
+              <div class="chart-area" id="revenueChart">
+                <div class="chart-bars" id="revenueBars"></div>
+              </div>
+            </div>
+            <div class="chart-container">
+              <h3>Purchase Status Distribution</h3>
+              <div class="chart-donut" id="purchaseChart">
+                <div class="donut-stats" id="purchaseStats"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="analytics-tables">
+            <div class="analytics-section">
+              <h3>Audit Request Status</h3>
+              <div class="status-breakdown" id="auditStatusBreakdown"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Settings Panel -->
+        <div id="settings-panel" class="admin-panel">
+          <div class="panel-header">
+            <h2>Global Settings</h2>
+            <button class="btn btn-primary" onclick="AdminPanel.saveAllSettings()">
+              <svg viewBox="0 0 24 24" width="16" height="16"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              Save Settings
+            </button>
+          </div>
+
+          <div class="settings-sections">
+            <div class="settings-section">
+              <h3>General Settings</h3>
+              <div class="settings-grid">
+                <div class="setting-item">
+                  <label for="settingSiteName">Site Name</label>
+                  <input type="text" id="settingSiteName" data-key="site_name" placeholder="Volitov D">
+                </div>
+                <div class="setting-item">
+                  <label for="settingSiteDescription">Site Description</label>
+                  <input type="text" id="settingSiteDescription" data-key="site_description" placeholder="Ultra-premium social media agency">
+                </div>
+                <div class="setting-item">
+                  <label for="settingContactEmail">Contact Email</label>
+                  <input type="email" id="settingContactEmail" data-key="contact_email" placeholder="contact@volitovd.com">
+                </div>
+                <div class="setting-item">
+                  <label for="settingContactPhone">Contact Phone</label>
+                  <input type="text" id="settingContactPhone" data-key="contact_phone" placeholder="+1 (555) 123-4567">
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <h3>Payment Settings</h3>
+              <div class="settings-grid">
+                <div class="setting-item">
+                  <label for="settingCurrency">Default Currency</label>
+                  <select id="settingCurrency" data-key="default_currency">
+                    <option value="USD">USD ($)</option>
+                    <option value="EUR">EUR (€)</option>
+                    <option value="GBP">GBP (£)</option>
+                  </select>
+                </div>
+                <div class="setting-item">
+                  <label for="settingPaymentRedirect">Payment Success URL</label>
+                  <input type="text" id="settingPaymentRedirect" data-key="payment_success_url" placeholder="/thank-you">
+                </div>
+                <div class="setting-item full-width">
+                  <label for="settingPaymentGateways">Active Payment Gateways</label>
+                  <div class="checkbox-group">
+                    <label class="checkbox-label"><input type="checkbox" id="gatewayStripe" data-gateway="stripe"> Stripe</label>
+                    <label class="checkbox-label"><input type="checkbox" id="gatewayPaypal" data-gateway="paypal"> PayPal</label>
+                    <label class="checkbox-label"><input type="checkbox" id="gatewayLemon" data-gateway="lemonsqueezy"> Lemon Squeezy</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <h3>Feature Toggles</h3>
+              <div class="settings-grid">
+                <div class="setting-item toggle-item">
+                  <div class="toggle-info">
+                    <label>Maintenance Mode</label>
+                    <span class="toggle-desc">Disable public access to the website</span>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="settingMaintenanceMode" data-key="maintenance_mode">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-item toggle-item">
+                  <div class="toggle-info">
+                    <label>App Sync</label>
+                    <span class="toggle-desc">Enable mobile app synchronization</span>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="settingAppSync" data-key="app_sync_enabled">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="setting-item toggle-item">
+                  <div class="toggle-info">
+                    <label>Email Notifications</label>
+                    <span class="toggle-desc">Send email notifications for new orders</span>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox" id="settingEmailNotif" data-key="email_notifications">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <h3>Data Management</h3>
+              <div class="settings-actions">
+                <button class="btn btn-outline" onclick="AdminPanel.exportData()">
+                  <svg viewBox="0 0 24 24" width="16" height="16"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Export All Data
+                </button>
+                <button class="btn btn-outline" onclick="document.getElementById('importFile').click()">
+                  <svg viewBox="0 0 24 24" width="16" height="16"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  Import Data
+                </button>
+                <input type="file" id="importFile" accept=".json" style="display:none" onchange="AdminPanel.importData(event)">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Blog Modal -->
+  <div id="blogModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="blogModalTitle">New Blog Post</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('blogModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="blogForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveBlog();">
+        <div class="form-group"><label>Title</label><input type="text" name="blogTitle" required></div>
+        <div class="form-row">
+          <div class="form-group"><label>Category</label><input type="text" name="blogCategory"></div>
+          <div class="form-group"><label>Status</label><select name="blogStatus"><option value="draft">Draft</option><option value="published">Published</option><option value="hidden">Hidden</option></select></div>
+        </div>
+        <div class="form-group"><label>Excerpt</label><textarea name="blogExcerpt" rows="2"></textarea></div>
+        <div class="form-group"><label>Content</label><textarea name="blogContent" rows="6"></textarea></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('blogModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveBlog()">Save Blog</button></div>
+    </div>
+  </div>
+
+  <!-- Product Modal -->
+  <div id="productModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="productModalTitle">New Product</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('productModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="productForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveProduct();">
+        <div class="form-group"><label>Name</label><input type="text" name="productName" required></div>
+        <div class="form-row">
+          <div class="form-group"><label>Category</label><select name="productCategory" id="productCategory"></select></div>
+          <div class="form-group"><label>Price</label><input type="number" name="productPrice" step="0.01" required></div>
+        </div>
+        <div class="form-group"><label>Status</label><select name="productStatus"><option value="draft">Draft</option><option value="published">Published</option><option value="hidden">Hidden</option></select></div>
+        <div class="form-group"><label>Description</label><textarea name="productDescription" rows="4"></textarea></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('productModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveProduct()">Save Product</button></div>
+    </div>
+  </div>
+
+  <!-- Category Modal -->
+  <div id="categoryModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="categoryModalTitle">New Category</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('categoryModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="categoryForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveCategory();">
+        <div class="form-group"><label>Name</label><input type="text" name="categoryName" required></div>
+        <div class="form-group"><label>Description</label><textarea name="categoryDescription" rows="3"></textarea></div>
+        <div class="form-group"><label>Status</label><select name="categoryStatus"><option value="true">Active</option><option value="false">Inactive</option></select></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('categoryModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveCategory()">Save Category</button></div>
+    </div>
+  </div>
+
+  <!-- Package Modal -->
+  <div id="packageModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="packageModalTitle">New Package</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('packageModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="packageForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.savePackage();">
+        <div class="form-group"><label>Name</label><input type="text" name="packageName" required></div>
+        <div class="form-row">
+          <div class="form-group"><label>Tier</label><input type="text" name="packageTier" placeholder="e.g., Starter, Pro, Enterprise"></div>
+          <div class="form-group"><label>Price</label><input type="number" name="packagePrice" step="0.01" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Billing</label><select name="packageBilling"><option value="monthly">Monthly</option><option value="yearly">Yearly</option><option value="one-time">One-time</option></select></div>
+          <div class="form-group"><label>Status</label><select name="packageStatus"><option value="draft">Draft</option><option value="live">Live</option><option value="archived">Archived</option></select></div>
+        </div>
+        <div class="form-group"><label>Description</label><textarea name="packageDescription" rows="4"></textarea></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('packageModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.savePackage()">Save Package</button></div>
+    </div>
+  </div>
+
+  <!-- App Modal -->
+  <div id="appModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="appModalTitle">New App</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('appModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="appForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveApp();">
+        <div class="form-group"><label>Name</label><input type="text" name="appName" required></div>
+        <div class="form-row">
+          <div class="form-group"><label>Platform</label><select name="appPlatform"><option value="ios">iOS</option><option value="android">Android</option><option value="windows">Windows</option><option value="macos">macOS</option><option value="web">Web</option><option value="all">All Platforms</option></select></div>
+          <div class="form-group"><label>Version</label><input type="text" name="appVersion" placeholder="1.0.0"></div>
+        </div>
+        <div class="form-group"><label>Download URL</label><input type="url" name="appDownloadUrl"></div>
+        <div class="form-group"><label>Status</label><select name="appStatus"><option value="draft">Draft</option><option value="published">Published</option><option value="hidden">Hidden</option></select></div>
+        <div class="form-group"><label>Description</label><textarea name="appDescription" rows="4"></textarea></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('appModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveApp()">Save App</button></div>
+    </div>
+  </div>
+
+  <!-- Discount Modal -->
+  <div id="discountModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="discountModalTitle">New Discount</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('discountModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="discountForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveDiscount();">
+        <div class="form-row">
+          <div class="form-group"><label>Code</label><input type="text" name="discountCode" id="discountCode" required></div>
+          <div class="form-group"><label>Name</label><input type="text" name="discountName" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Type</label><select name="discountType"><option value="percentage">Percentage (%)</option><option value="fixed">Fixed Amount ($)</option></select></div>
+          <div class="form-group"><label>Value</label><input type="number" name="discountValue" step="0.01" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Max Uses</label><input type="number" name="discountMaxUses" placeholder="Unlimited"></div>
+          <div class="form-group"><label>Active</label><label class="toggle-switch"><input type="checkbox" name="discountActive" checked><span class="toggle-slider"></span></label></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Start Date</label><input type="date" name="discountStartDate"></div>
+          <div class="form-group"><label>End Date</label><input type="date" name="discountEndDate"></div>
+        </div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('discountModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveDiscount()">Save Discount</button></div>
+    </div>
+  </div>
+
+  <!-- Theme Modal -->
+  <div id="themeModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="themeModalTitle">New Theme</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('themeModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="themeForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveTheme();">
+        <div class="form-group"><label>Name</label><input type="text" name="themeName" required></div>
+        <div class="form-row">
+          <div class="form-group"><label>Type</label><select name="themeType"><option value="seasonal">Seasonal</option><option value="promotional">Promotional</option><option value="special">Special</option></select></div>
+          <div class="form-group"><label>Active</label><label class="toggle-switch"><input type="checkbox" name="themeActive"><span class="toggle-slider"></span></label></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Primary Color</label><input type="color" name="themePrimaryColor" value="#00d4ff"></div>
+          <div class="form-group"><label>Secondary Color</label><input type="color" name="themeSecondaryColor" value="#7c3aed"></div>
+        </div>
+        <div class="form-group"><label>Description</label><textarea name="themeDescription" rows="3"></textarea></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('themeModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveTheme()">Save Theme</button></div>
+    </div>
+  </div>
+
+  <!-- Integration Modal -->
+  <div id="integrationModal" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="integrationModalTitle">Configure Integration</h2>
+        <button class="modal-close" onclick="AdminPanel.hideModal('integrationModal')"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      </div>
+      <form id="integrationForm" class="modal-body" onsubmit="event.preventDefault(); AdminPanel.saveIntegration();">
+        <input type="hidden" name="integrationName" id="integrationName">
+        <input type="hidden" name="integrationType" id="integrationType">
+        <div class="form-group"><label>API Key</label><input type="text" name="integrationApiKey" placeholder="Enter API key"></div>
+        <div class="form-group"><label>API Secret</label><input type="password" name="integrationApiSecret" placeholder="Enter API secret"></div>
+        <div class="form-group"><label>Webhook URL</label><input type="url" name="integrationWebhook" placeholder="https://..."></div>
+        <div class="form-group"><label>Active</label><label class="toggle-switch"><input type="checkbox" name="integrationActive"><span class="toggle-slider"></span></label></div>
+      </form>
+      <div class="modal-footer"><button class="btn btn-outline" onclick="AdminPanel.hideModal('integrationModal')">Cancel</button><button class="btn btn-primary" onclick="AdminPanel.saveIntegration()">Save Integration</button></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/admin-api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

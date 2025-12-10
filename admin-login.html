@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin Login - Volitov D Dashboard Access">
+  <title>Admin Login | Volitov D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <nav class="sidebar">
+      <div class="sidebar-logo"><img src="assets/logo.jpg" alt="Volitov D" style="width: 55px; height: 55px; object-fit: contain;"></div>
+      <div class="sidebar-nav">
+        <a href="index.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Home</span>
+        </a>
+        <a href="packages.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Packages</span>
+        </a>
+        <a href="blog.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Blog</span>
+        </a>
+        <a href="store.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Store</span>
+        </a>
+        <a href="apps.html" class="nav-item">
+          <span class="nav-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </span>
+          <span class="nav-tooltip">Apps</span>
+        </a>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <header class="top-header">
+        <a href="index.html" class="btn btn-glass">Back to Site</a>
+      </header>
+
+      <header class="mobile-header">
+        <span class="mobile-logo">Admin</span>
+        <a href="index.html" class="btn btn-glass mobile-cta">Back</a>
+      </header>
+
+      <section class="auth-section">
+        <div class="container">
+          <div class="auth-container">
+            <div class="auth-card">
+              <div class="auth-header">
+                <div class="auth-logo">
+                  <img src="assets/logo.jpg" alt="Volitov D" style="width: 70px; height: 70px; object-fit: contain;">
+                </div>
+                <h1>Admin Access</h1>
+                <p>Sign in to the Volitov D admin dashboard</p>
+              </div>
+
+              <form id="adminLoginForm" class="auth-form">
+                <div class="form-group">
+                  <label for="email">Admin Email</label>
+                  <input type="email" id="email" name="email" required placeholder="admin@volitovd.com">
+                </div>
+                <div class="form-group">
+                  <label for="password">Password</label>
+                  <div class="password-input-wrapper">
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                    <button type="button" class="password-toggle" onclick="togglePassword('password')">
+                      <svg class="eye-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                      </svg>
+                      <svg class="eye-off-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+                        <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div id="loginError" class="auth-error" style="display: none;"></div>
+                <div id="loginSuccess" class="auth-success" style="display: none;"></div>
+                <button type="submit" class="btn btn-primary btn-lg auth-submit">Sign In to Dashboard</button>
+              </form>
+
+              <div class="auth-footer">
+                <p><a href="index.html">Return to website</a></p>
+              </div>
+            </div>
+
+            <div class="auth-info">
+              <h2>Admin Dashboard</h2>
+              <ul class="auth-benefits">
+                <li>
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Manage all audit requests and submissions</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>View and manage user accounts</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Control packages and pricing</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Monitor purchases and revenue</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="mobile-nav">
+        <div class="mobile-nav-items">
+          <a href="index.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+            <span>Home</span>
+          </a>
+          <a href="packages.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+            <span>Packages</span>
+          </a>
+          <a href="blog.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            <span>Blog</span>
+          </a>
+          <a href="store.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span>Store</span>
+          </a>
+          <a href="apps.html" class="mobile-nav-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+            <span>Apps</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <style>
+    .password-input-wrapper { position: relative; }
+    .password-toggle { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; padding: 5px; display: flex; align-items: center; justify-content: center; color: #999; transition: color 0.3s; }
+    .password-toggle:hover { color: #063666; }
+    .password-toggle svg { width: 18px; height: 18px; }
+    .form-group input[type="password"], .form-group input[type="text"] { padding-right: 40px; }
+    .auth-success { background: rgba(16, 185, 129, 0.1); color: #10b981; padding: 12px; border-radius: 8px; margin-bottom: 15px; font-size: 14px; }
+  </style>
+
+  <script>
+    function togglePassword(inputId) {
+      const input = document.getElementById(inputId);
+      const eyeIcon = event.target.closest('.password-toggle').querySelector('.eye-icon');
+      const eyeOffIcon = event.target.closest('.password-toggle').querySelector('.eye-off-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        eyeIcon.style.display = 'none';
+        eyeOffIcon.style.display = 'block';
+      } else {
+        input.type = 'password';
+        eyeIcon.style.display = 'block';
+        eyeOffIcon.style.display = 'none';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      await Auth.waitForReady();
+      
+      if (Auth.isAuthenticated() && Auth.isAdmin()) {
+        window.location.href = 'admin.html';
+        return;
+      }
+    });
+
+    document.getElementById('adminLoginForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const errorEl = document.getElementById('loginError');
+      const successEl = document.getElementById('loginSuccess');
+      const submitBtn = this.querySelector('.auth-submit');
+      
+      submitBtn.textContent = 'Signing in...';
+      submitBtn.disabled = true;
+      errorEl.style.display = 'none';
+      successEl.style.display = 'none';
+      
+      const result = await Auth.signIn(email, password);
+      
+      if (result.success) {
+        await Auth.waitForReady();
+        await Auth.loadUserProfile();
+        
+        if (Auth.isAdmin()) {
+          successEl.textContent = 'Login successful! Redirecting to dashboard...';
+          successEl.style.display = 'block';
+          setTimeout(() => {
+            window.location.href = 'admin.html';
+          }, 1000);
+        } else {
+          errorEl.textContent = 'Access denied. Admin privileges required.';
+          errorEl.style.display = 'block';
+          submitBtn.textContent = 'Sign In to Dashboard';
+          submitBtn.disabled = false;
+          await Auth.signOut();
+        }
+      } else {
+        errorEl.textContent = result.error || 'Invalid email or password';
+        errorEl.style.display = 'block';
+        submitBtn.textContent = 'Sign In to Dashboard';
+        submitBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

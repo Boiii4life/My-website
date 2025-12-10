@@ -1,0 +1,53 @@
+modules = ["web", "nodejs-20", "bash"]
+[agent]
+expertMode = true
+
+[nix]
+channel = "stable-25_05"
+packages = ["unzip", "python3"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Website"
+
+[[workflows.workflow]]
+name = "Website"
+author = "agent"
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash start.sh"
+waitForPort = 5000
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[[ports]]
+localPort = 36921
+externalPort = 3000
+
+[[ports]]
+localPort = 38485
+externalPort = 3001
+
+[userenv]
+
+[userenv.shared]
+SUPABASE_URL = "https://jxoxpmlwdoprhllaufcv.supabase.co"
+SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp4b3hwbWx3ZG9wcmhsbGF1ZmN2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjA1MjYzMTQsImV4cCI6MjA3NjEwMjMxNH0.Kl_jtbfEre-XD6WPepXNCCBXbL9uhypWwMq2GQq-WjE"
+
+[deployment]
+deploymentTarget = "static"
+publicDir = "."
